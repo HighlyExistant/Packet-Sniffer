@@ -1,0 +1,16 @@
+[package]
+name = "packet_sniffer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+
+[dependencies.windows-sys]
+version = "0.61.2"
+features = [
+    "Win32_Networking",
+    "Win32_Networking_WinSock",
+    "Win32_System_IO",
+    "Win32_UI_Input_KeyboardAndMouse",
+]
